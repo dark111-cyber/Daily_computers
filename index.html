@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily-computers - Toko Laptop Terpercaya & Bergaransi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- FLOATING WHATSAPP BUTTON -->
+    <a href="https://wa.me/6281234567890?text=Halo%20Daily-computers,%20saya%20butuh%20rekomendasi%20laptop%20yang%20bagus." class="floating-wa" target="_blank" title="Chat Admin">
+        <i class="fab fa-whatsapp"></i> <span>Konsultasi Gratis</span>
+    </a>
+
+    <!-- Header & Navigasi -->
+    <header>
+        <div class="logo">💻 DAILY-COMPUTERS</div>
+        <nav>
+            <a href="#produk">Katalog Laptop</a>
+            <a href="#faq">FAQ</a>
+            <a href="#testimoni">Testimoni</a>
+            <!-- Tombol Keranjang yang Interaktif -->
+            <button class="cart-toggle-btn" onclick="toggleCartModal()">
+                <i class="fa-solid fa-cart-shopping"></i> Keranjang (<span id="cartCount">0</span>)
+            </button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>TEKNOLOGI TERBARU DI UJUNG JARI ANDA.</h1>
+            <p>Daily-computers menyediakan laptop spesifikasi tinggi dengan jaminan garansi resmi dan pelayanan purna jual terbaik.</p>
+            <a href="#produk" class="btn-buy-link">
+                <button class="btn-buy"><i class="fa-solid fa-bag-shopping"></i> Lihat Katalog</button>
+            </a>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=500" alt="Laptop Unggulan">
+        </div>
+    </section>
+
+    <!-- TRUST BADGES SECTION -->
+    <section class="trust-badges">
+        <div class="badge-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div>
+                <h4>100% Garansi Resmi</h4>
+                <p>Semall unit baru & bergaransi</p>
+            </div>
+        </div>
+        <div class="badge-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <div>
+                <h4>Pengiriman Aman</h4>
+                <p>Packing kayu & asuransi gratis</p>
+            </div>
+        </div>
+        <div class="badge-item">
+            <i class="fa-solid fa-user-check"></i>
+            <div>
+                <h4>Teknisi Berpengalaman</h4>
+                <p>Siap bantu instalasi software</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Konten Utama -->
+    <main class="container" id="produk">
+        <section class="products-section">
+            <h2><i class="fa-solid fa-fire" style="color: #e65c00;"></i> PRODUK UNGGULAN KAMI</h2>
+            <div class="grid-products" id="productGrid"></div>
+        </section>
+
+        <!-- Bagian Filter Samping -->
+        <aside class="sidebar-filter">
+            <h3><i class="fa-solid fa-sliders"></i> FILTER PENCARIAN</h3>
+            <div class="filter-group">
+                <label>Cari Nama Laptop</label>
+                <input type="text" id="searchFilter" placeholder="Ketik tipe laptop..." oninput="filterProducts()">
+            </div>
+            <div class="filter-group">
+                <label>Pilih Merek</label>
+                <select id="brandFilter" onchange="filterProducts()">
+                    <option value="Semua">Semua Merek</option>
+                    <option value="ASUS">ASUS</option>
+                    <option value="Lenovo">Lenovo</option>
+                    <option value="HP">HP</option>
+                </select>
+            </div>
+        </aside>
+    </main>
+
+    <!-- FAQ SECTION (Fitur Baru: Menjawab Keraguan Pembeli) -->
+    <section class="faq-section" id="faq">
+        <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h4><i class="fa-solid fa-circle-question"></i> Apakah produk di Daily-computers Original?</h4>
+                <p>Ya, 100% original, baru, dan bersegel resmi sesuai dengan kebijakan distributor masing-masing merek.</p>
+            </div>
+            <div class="faq-item">
+                <h4><i class="fa-solid fa-circle-question"></i> Bagaimana sistem pembayarannya?</h4>
+                <p>Untuk saat ini kami melayani pembayaran via transfer bank resmi toko kami, atau COD (Bayar di Tempat) untuk wilayah area kota tertentu setelah konfirmasi via WhatsApp.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL SECTION -->
+    <section class="testimonials" id="testimoni">
+        <h2>Apa Kata Mereka Tentang Kami?</h2>
+        <div class="testimonial-grid">
+            <div class="testi-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"Pelayanan ramah banget, respon cepat via WA. Laptop Asus ROG mendarat dengan selamat, packing kayunya tebal!"</p>
+                <h4>- Budi Darmawan (Programmer)</h4>
+            </div>
+            <div class="testi-card">
+                <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                <p>"Beli ThinkPad di Daily-computers buat kebutuhan kantor, dapet bonus tas sama mouse wireless. Recommended seller!"</p>
+                <h4>- Siska Amelia (HR Manager)</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DETAIL PRODUK (POP-UP DETIL) -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div class="modal-body">
+                <img id="modalImg" src="" alt="Detail Laptop">
+                <div class="modal-info">
+                    <h2 id="modalTitle">Nama Laptop</h2>
+                    <p id="modalPrice" class="price"></p>
+                    <p><strong>Status Ketersediaan:</strong> <span id="modalStock" class="stock-badge"></span></p>
+                    <p><strong>Spesifikasi Utama:</strong></p>
+                    <p id="modalSpecs" style="background: #f4f7f6; padding: 10px; border-radius: 5px; font-size: 0.9rem;"></p>
+                    <button id="modalAddCartBtn" class="btn-add"><i class="fa-solid fa-cart-plus"></i> Masukkan Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL KERANJANG BELANJA (Fitur Utama Baru!) -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="toggleCartModal()">&times;</span>
+            <h2><i class="fa-solid fa-cart-shopping"></i> Keranjang Belanja Anda</h2>
+            <div id="cartItemsContainer" style="margin-top: 20px;">
+                <!-- Daftar barang belanjaan masuk ke sini -->
+            </div>
+            <div class="cart-summary">
+                <h3>Total: <span id="cartTotalText">Rp 0</span></h3>
+                <button class="btn-checkout" onclick="checkoutToWhatsApp()"><i class="fab fa-whatsapp"></i> Kirim Pesanan ke WhatsApp</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER DENGAN LOGO EKSPEDISI & PEMBAYARAN -->
+    <footer>
+        <div class="footer-info">
+            <p>&copy; 2026 Daily-computers. All Rights Reserved.</p>
+            <div class="payment-shipping-icons">
+                <span><i class="fa-solid fa-credit-card"></i> BCA / Mandiri / BNI</span> | 
+                <span><i class="fa-solid fa-box-open"></i> JNE / J&T / Sicepat</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT UNTUK SISTEM KERANJANG & CHECKOUT WA MASSAL -->
+    <script>
+        const products = [
+            { id: 1, name: "Asus ROG Zephyrus", brand: "ASUS", specs: "Ryzen 7, 16GB RAM, 1TB SSD, RTX 4050", price: 18500000, priceStr: "Rp 18.500.000", stockStatus: "Sisa 2 Unit Lagi!", img: "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=300" },
+            { id: 2, name: "Lenovo ThinkPad X1 Carbon", brand: "Lenovo", specs: "Core i7 Gen 13, 16GB RAM, 512GB SSD", price: 14200000, priceStr: "Rp 14.200.000", stockStatus: "Ready Stok", img: "https://images.unsplash.com/photo-1593642632823-8f785ba67e45?w=300" },
+            { id: 3, name: "HP ProBook X14 G9", brand: "HP", specs: "Core i5, 8GB RAM, 512GB SSD", price: 9800000, priceStr: "Rp 9.800.000", stockStatus: "Stok Menipis", img: "https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=300" }
+        ];
+
+        const noWA = "6281234567890"; // GANTI JADI NOMOR WA KAMU
+        let cart = [];
+
+        function displayProducts(data) {
+            const grid = document.getElementById('productGrid');
+            grid.innerHTML = "";
+            if(data.length === 0) {
+                grid.innerHTML = "<p style='grid-column: 1/-1; text-align:center; color:#888;'>Laptop tidak ditemukan...</p>";
+                return;
+            }
+            data.forEach(p => {
+                grid.innerHTML += `
+                    <div class="product-card">
+                        <span class="card-stock-label">${p.stockStatus}</span>
+                        <img src="${p.img}" alt="${p.name}" onclick="openModal(${p.id})">
+                        <h3 onclick="openModal(${p.id})">${p.name}</h3>
+                        <p class="specs">${p.specs}</p>
+                        <p class="price">${p.priceStr}</p>
+                        <div class="card-buttons">
+                            <button class="btn-detail" onclick="openModal(${p.id})">Detail</button>
+                            <button class="btn-add" onclick="addToCart(${p.id})"><i class="fa-solid fa-cart-plus"></i> +Keranjang</button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function filterProducts() {
+            const searchVal = document.getElementById('searchFilter').value.toLowerCase();
+            const brandVal = document.getElementById('brandFilter').value;
+            const filtered = products.filter(p => {
+                return (p.name.toLowerCase().includes(searchVal) || p.specs.toLowerCase().includes(searchVal)) && (brandVal === "Semua" || p.brand === brandVal);
+            });
+            displayProducts(filtered);
+        }
+
+        function openModal(id) {
+            const p = products.find(prod => prod.id === id);
+            if(!p) return;
+            document.getElementById('modalImg').src = p.img;
+            document.getElementById('modalTitle').innerText = p.name;
+            document.getElementById('modalPrice').innerText = p.priceStr;
+            document.getElementById('modalSpecs').innerText = p.specs;
+            document.getElementById('modalStock').innerText = p.stockStatus;
+            document.getElementById('modalAddCartBtn').onclick = function() { addToCart(p.id); closeModal(); };
+            document.getElementById('productModal').style.display = "block";
+        }
+
+        function closeModal() { document.getElementById('productModal').style.display = "none"; }
+
+        // SISTEM ENGINE KERANJANG BELANJA
+        function addToCart(id) {
+            const p = products.find(prod => prod.id === id);
+            const existingItem = cart.find(item => item.id === id);
+            if(existingItem) {
+                existingItem.qty += 1;
+            } else {
+                cart.push({ ...p, qty: 1 });
+            }
+            updateCartUI();
+        }
+
+        function removeFromCart(id) {
+            cart = cart.filter(item => item.id !== id);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const count = cart.reduce((sum, item) => sum + item.qty, 0);
+            document.getElementById('cartCount').innerText = count;
+
+            const container = document.getElementById('cartItemsContainer');
+            container.innerHTML = "";
+            
+            if(cart.length === 0) {
+                container.innerHTML = "<p style='color:#64748b;'>Keranjang kosong.</p>";
+                document.getElementById('cartTotalText').innerText = "Rp 0";
+                return;
+            }
+
+            let total = 0;
+            cart.forEach(item => {
+                total += (item.price * item.qty);
+                container.innerHTML += `
+                    <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #e2e8f0; padding:10px 0;">
+                        <div>
+                            <h4>${item.name}</h4>
+                            <p style="font-size:0.85rem; color:#64748b;">${item.priceStr} x ${item.qty}</p>
+                        </div>
+                        <button onclick="removeFromCart(${item.id})" style="background:none; border:none; color:#ef4444; cursor:pointer;"><i class="fa-solid fa-trash-can"></i> Hapus</button>
+                    </div>
+                `;
+            });
+            document.getElementById('cartTotalText').innerText = "Rp " + total.toLocaleString('id-ID');
+        }
+
+        function toggleCartModal() {
+            const modal = document.getElementById('cartModal');
+            modal.style.display = (modal.style.display === "block") ? "none" : "block";
+        }
+
+        // FORMAT EMAIL/TEXT WA UNTUK CHECKOUT MASSAL
+        function checkoutToWhatsApp() {
+            if(cart.length === 0) {
+                alert("Keranjang kamu masih kosong!");
+                return;
+            }
+            let text = "Halo *Daily-computers*, saya mau pesan produk berikut:\n\n";
+            let total = 0;
+            cart.forEach((item, index) => {
+                text += `${index + 1}. *${item.name}*\n   Spesifikasi: ${item.specs}\n   Jumlah: ${item.qty} Unit\n   Harga: ${item.priceStr}\n\n`;
+                total += (item.price * item.qty);
+            });
+            text += `*Total Keseluruhan:* Rp ${total.toLocaleString('id-ID')}\n\nMohon informasi ketersediaan unit dan kelanjutan proses pengirimannya. Terima kasih!`;
+            
+            window.open(`https://wa.me/${noWA}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        window.onclick = function(e) {
+            if (e.target == document.getElementById('productModal')) closeModal();
+            if (e.target == document.getElementById('cartModal')) toggleCartModal();
+        }
+
+        displayProducts(products);
+    </script>
+</body>
+</html>
